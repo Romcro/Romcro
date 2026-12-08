@@ -42,6 +42,7 @@
     <div class="cta-row">
       <a class="btn primary" href="#projets">Voir les projets</a>
       <a class="btn" href="#contact">Me contacter</a>
+      <a class="btn" href="https://github.com/Romcro" target="_blank" rel="noopener">GitHub</a>
     </div>
   </div>
 </header>
@@ -78,6 +79,7 @@
       <div class="head">
         <span class="label">Projets</span>
         <h2>Ce que j'ai construit et porté.</h2>
+        <a class="more" href="https://github.com/Romcro" target="_blank" rel="noopener">Tout mon code sur GitHub →</a>
       </div>
       <div class="filters" role="group" aria-label="Filtrer les projets">
         <button type="button" id="f-all" data-f="all" aria-pressed="true">Tous</button>
@@ -86,6 +88,19 @@
         <button type="button" id="f-man" data-f="man" aria-pressed="false">Management</button>
       </div>
       <div class="projects">
+        <article class="project" data-cat="ia">
+          <div class="meta"><span class="label">Nov. 2026</span><span class="label">Outil interne</span></div>
+          <h3>Excel Shield · anonymisation RGPD</h3>
+          <p class="role">Application de bureau pour faire analyser des fichiers clients par l'IA sans exposer de données personnelles</p>
+          <ul>
+            <li>Remplace noms et prénoms d'un fichier Excel par des jetons, en local, avant envoi à Claude.</li>
+            <li>Table de correspondance chiffrée par mot de passe (PBKDF2, Fernet), puis réinjection des vraies identités dans le fichier enrichi par l'IA.</li>
+            <li>Python, pandas et CustomTkinter, livré en .dmg et .exe via GitHub Actions, avec un test de bout en bout du pipeline.</li>
+          </ul>
+          <div class="tags"><span class="tag">Python</span><span class="tag">pandas</span><span class="tag">RGPD</span><span class="tag">GitHub Actions</span></div>
+          <div class="links"><a href="https://romcro.github.io/anonymisation-daa-excel/" target="_blank" rel="noopener">Voir la page →</a><a href="https://github.com/Romcro/anonymisation-daa-excel" target="_blank" rel="noopener">Code source</a></div>
+        </article>
+
         <article class="project" data-cat="ia com">
           <div class="meta"><span class="label">Janv. 2025 – juin 2026</span><span class="award">Prix Innovation Grand Est</span></div>
           <h3>Goodforest</h3>
@@ -279,6 +294,7 @@
     <div class="contact-lines">
       <div class="contact-line"><a href="mailto:crochatromuald@gmail.com" id="mail">crochatromuald@gmail.com</a><button class="copy" type="button" id="copy-mail">Copier</button></div>
       <div class="contact-line"><a href="https://www.linkedin.com/in/romuald-crochat" target="_blank" rel="noopener">linkedin.com/in/romuald-crochat</a></div>
+      <div class="contact-line"><a href="https://github.com/Romcro" target="_blank" rel="noopener">github.com/Romcro</a></div>
     </div>
     <footer>© 2026 Romuald Crochat · Metz, Grand Est</footer>
   </div>
