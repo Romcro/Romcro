@@ -257,3 +257,13 @@
     })(0);
   }
 })();
+
+(function () {
+  var w = document.getElementById('works');
+  if (!w) return;
+  var step = function (d) { w.scrollBy({ left: d * w.clientWidth * 0.8, behavior: 'smooth' }); };
+  var p = document.getElementById('w-prev'), n = document.getElementById('w-next');
+  if (p) p.addEventListener('click', function () { step(-1); });
+  if (n) n.addEventListener('click', function () { step(1); });
+  w.addEventListener('keydown', function (e) { if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1); });
+})();
