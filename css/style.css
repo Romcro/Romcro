@@ -331,3 +331,16 @@ section.block.slim { padding-block: clamp(40px, 6vw, 64px); }
 .work figcaption span { font-size: .78rem; color: var(--ink-soft); white-space: nowrap; }
 .project .case { margin: 0; color: var(--ink-soft); font-size: .97rem; }
 @media (max-width: 760px) { .works-nav { display: none; } .work { flex-basis: 62%; } }
+
+/* Portrait */
+.hero .avatar { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; border: 2px solid var(--paper); box-shadow: 0 0 0 1.5px var(--accent); }
+.hero .portrait { display: none; margin: 0; }
+@media (min-width: 960px) {
+  .hero .wrap { grid-template-columns: minmax(0, 1fr) clamp(260px, 28vw, 340px); column-gap: clamp(32px, 5vw, 64px); }
+  .hero .wrap > * { grid-column: 1; }
+  .hero .wrap > .portrait { display: block; grid-column: 2; grid-row: 1 / span 6; align-self: center; }
+  .hero .portrait img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 28px; box-shadow: 0 40px 80px -48px color-mix(in srgb, var(--accent) 80%, transparent); outline: 1.5px solid var(--line); outline-offset: 8px; }
+  .hero .avatar { display: none; }
+  .hero h1 { font-size: clamp(2.3rem, 5.2vw, 4.4rem); }
+  .hero h1 .h1-line { white-space: nowrap; }
+}
