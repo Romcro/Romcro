@@ -339,7 +339,7 @@ section.block.slim { padding-block: clamp(40px, 6vw, 64px); }
   .hero .wrap { grid-template-columns: minmax(0, 1fr) clamp(260px, 28vw, 340px); column-gap: clamp(32px, 5vw, 64px); }
   .hero .wrap > * { grid-column: 1; }
   .hero .wrap > .portrait { display: block; grid-column: 2; grid-row: 1 / span 6; align-self: center; }
-  .hero .portrait img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 28px; box-shadow: 0 40px 80px -48px color-mix(in srgb, var(--accent) 80%, transparent); outline: 1.5px solid var(--line); outline-offset: 8px; }
+  .hero .portrait img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 28px; box-shadow: 0 40px 80px -48px color-mix(in srgb, var(--accent) 80%, transparent); outline: 1.5px solid var(--line); outline-offset: 8px; }
   .hero .avatar { display: none; }
   .hero h1 { font-size: clamp(2.3rem, 5.2vw, 4.4rem); }
   .hero h1 .h1-line { white-space: nowrap; }
